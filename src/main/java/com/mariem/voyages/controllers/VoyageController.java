@@ -18,7 +18,7 @@ import com.mariem.voyages.service.VoyageService;
 public class VoyageController {
 @Autowired
 VoyageService voyageService;
- @RequestMapping("/ListeVoyages")
+ @RequestMapping("listeVoyages")
 public String listeVoyages(ModelMap modelMap, @RequestParam (name="page",defaultValue = "0") int page, @RequestParam (name="size", defaultValue = "2") int size)
 {
 	 Page<Voyage> voys = voyageService.getAllVoyagesParPage(page, size);

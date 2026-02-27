@@ -5,6 +5,7 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import jakarta.persistence.ManyToOne;
 
 @Entity
 public class Voyage {
@@ -15,6 +16,8 @@ public class Voyage {
 	private Double prix;
 	private Date dateDepart;
 	private Date dateRetour;
+	@ManyToOne
+	private Circuit circuit;
 	
 	public Voyage() {
 		super();
@@ -63,6 +66,14 @@ public class Voyage {
 	public String toString() {
 		return "Voyage [idVoyage=" + idVoyage + ", destination=" + destination + ", prix=" + prix + ", dateDepart="
 				+ dateDepart + ", dateRetour=" + dateRetour + "]";
+	}
+
+	public Circuit getCircuit() {
+		return circuit;
+	}
+
+	public void setCircuit(Circuit circuit) {
+		this.circuit = circuit;
 	}
 	
 
