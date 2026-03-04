@@ -9,13 +9,18 @@ import org.springframework.stereotype.Service;
 
 import com.mariem.voyages.entities.Circuit;
 import com.mariem.voyages.entities.Voyage;
+import com.mariem.voyages.repos.CircuitRepository;
 import com.mariem.voyages.repos.VoyageRepository;
+import com.mariem.voyages.repos.CircuitRepository;
 
 @Service
 public class VoyageServiceImpl implements VoyageService {
 	
 	@Autowired
 	VoyageRepository voyageRepository;
+	
+	@Autowired
+	CircuitRepository circuitRepository;
 
 	@Override
 	public Voyage saveVoyage(Voyage v) {
@@ -87,5 +92,12 @@ public class VoyageServiceImpl implements VoyageService {
 	public List<Voyage> trierVoyagesDestinationPrix() {
 		return voyageRepository.trierVoyagesDestinationsPrix();
 	}
+
+	@Override
+	public List<Circuit> getAllCircuits() {
+		return circuitRepository.findAll();
+
+	}
+	
 
 }

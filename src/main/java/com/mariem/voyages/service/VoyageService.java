@@ -23,5 +23,8 @@ public interface VoyageService {
 
 	
 	Page<Voyage> getAllVoyagesParPage(int page, int size);
+	
+	List<Circuit> getAllCircuits();
+
 
 }

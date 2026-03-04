@@ -21,9 +21,9 @@ public class VoyagesApplication implements CommandLineRunner {
 
 	@Override
 	public void run(String... args) throws Exception {
-		voyageService.saveVoyage(new Voyage("paris,france",3000.500,new Date(),new Date()));
-		voyageService.saveVoyage(new Voyage("rome,italy",2000.500,new Date(),new Date()));
-		voyageService.saveVoyage(new Voyage("istanbul,turkey",1000.500,new Date(),new Date()));
+		voyageService.saveVoyage(new Voyage("Paris,France",3000.500,new Date(),new Date()));
+		voyageService.saveVoyage(new Voyage("Rome,Italy",2000.500,new Date(),new Date()));
+		voyageService.saveVoyage(new Voyage("Istanbul,Turkey",1000.500,new Date(),new Date()));
 	}
 
 }

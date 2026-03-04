@@ -26,7 +26,7 @@ public interface VoyageRepository extends JpaRepository<Voyage, Long> {
 	
 	List<Voyage> findByOrderByDestinationAsc();
 	
-	@Query("select v from Voyage v order by v.Destination ASC, v.prix DESC")
+	@Query("select v from Voyage v order by v.destination ASC, v.prix DESC")
 	List<Voyage> trierVoyagesDestinationsPrix ();
 
 	
